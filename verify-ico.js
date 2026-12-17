@@ -1,0 +1,10 @@
+const fs=require('node:fs');
+const {NtExecutable,NtExecutableResource,Resource}=require('resedit');
+const exe=NtExecutable.from(fs.readFileSync('dist/Tiana-win32-x64/Tiana.exe'),{ignoreCert:true});
+const res=NtExecutableResource.from(exe);
+const g=Resource.IconGroupEntry.fromEntries(res.entries)[0];
+const big=g.icons.find(i=>i.width===0||i.width===256);
+const rt=res.entries.filter(e=>e.type===3);
+const hit=rt.find(e=>e.id===big.iconID);
+console.log('RT_ICON entries',rt.length,'target id',big.iconID,'bytes',hit&&hit.bin&&hit.bin.length);
+if(hit&&hit.bin) fs.writeFileSync('/tmp/exe-256.png',Buffer.from(hit.bin));

@@ -1,0 +1,134 @@
+:root {
+  --sidebar-w: 232px;
+  --bg: #0d0f13;
+  --bg-side: #111419;
+  --bg-hover: #1a1f27;
+  --bg-active: #222934;
+  --line: #232a34;
+  --text: #e7eaf0;
+  --text-dim: #8b95a5;
+  --accent: #4c8dff;
+  --radius: 10px;
+}
+body.theme-light {
+  --bg: #ffffff;
+  --bg-side: #f4f6f9;
+  --bg-hover: #e9edf3;
+  --bg-active: #dde5f1;
+  --line: #dbe1ea;
+  --text: #14181f;
+  --text-dim: #5d6779;
+  --accent: #2f6fe4;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, "Inter", sans-serif;
+  font-size: 13.5px;
+  overflow: hidden;
+  user-select: none;
+}
+
+#app { display: flex; height: 100vh; }
+
+/* ---------- sidebar ---------- */
+#sidebar {
+  width: var(--sidebar-w);
+  min-width: var(--sidebar-w);
+  background: var(--bg-side);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  padding: 14px 10px 10px;
+  -webkit-app-region: drag;
+}
+#brand {
+  display: flex; align-items: center; gap: 10px;
+  padding: 4px 8px 16px;
+}
+#brandIcon { width: 26px; height: 26px; border-radius: 7px; }
+.brandname { font-weight: 650; letter-spacing: .2px; font-size: 15px; }
+
+#nav { display: flex; flex-direction: column; gap: 2px; -webkit-app-region: no-drag; overflow-y: auto; }
+.group-title {
+  font-size: 10.5px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--text-dim); padding: 12px 10px 5px;
+}
+.group-title:first-child { padding-top: 2px; }
+
+.item {
+  display: flex; align-items: center; gap: 11px;
+  padding: 9px 10px;
+  border-radius: var(--radius);
+  border: 0; background: transparent; color: var(--text);
+  font: inherit; text-align: left; cursor: pointer;
+  position: relative;
+  transition: background .12s ease;
+}
+.item:hover { background: var(--bg-hover); }
+.item.active { background: var(--bg-active); }
+.item.active::before {
+  content: ""; position: absolute; left: -10px; top: 9px; bottom: 9px;
+  width: 3px; border-radius: 0 3px 3px 0; background: var(--accent);
+}
+.mono {
+  width: 26px; height: 26px; border-radius: 8px;
+  display: grid; place-items: center;
+  font-size: 13px; font-weight: 700; color: #fff;
+  flex: 0 0 auto;
+}
+.item .label { flex: 1; font-size: 13.5px; }
+.item .dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: transparent; flex: 0 0 auto;
+}
+.item.loading .dot { background: var(--accent); animation: pulse 1.1s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+.item .kbd {
+  font-size: 10.5px; color: var(--text-dim);
+  border: 1px solid var(--line); border-radius: 5px;
+  padding: 1px 5px; flex: 0 0 auto;
+}
+
+#foot { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); -webkit-app-region: no-drag; }
+#themeBtn {
+  width: 100%; display: flex; align-items: center; gap: 9px;
+  padding: 8px 10px; border-radius: var(--radius);
+  border: 0; background: transparent; color: var(--text-dim);
+  font: inherit; cursor: pointer; text-align: left;
+}
+#themeBtn:hover { background: var(--bg-hover); color: var(--text); }
+#themeIcon { font-size: 14px; }
+
+/* ---------- views ---------- */
+#views { position: relative; flex: 1; background: var(--bg); }
+.view {
+  position: absolute; inset: 0;
+  border: 0; width: 100%; height: 100%;
+  display: none;
+}
+.view.active { display: flex; }
+
+.overlay {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  background: var(--bg); color: var(--text-dim); gap: 12px;
+  font-size: 13px; z-index: 5;
+}
+.overlay .box { display: grid; gap: 14px; justify-items: center; max-width: 420px; text-align: center; }
+.overlay button {
+  padding: 8px 16px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg-hover); color: var(--text); font: inherit; cursor: pointer;
+}
+.overlay button:hover { background: var(--bg-active); }
+.spinner {
+  width: 18px; height: 18px; border-radius: 50%;
+  border: 2px solid var(--line); border-top-color: var(--accent);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg) } }
+
+.hidden { display: none !important; }
+webview { display: flex; }

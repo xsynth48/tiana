@@ -1,0 +1,43 @@
+Tiana 1.0.0
+===========
+
+ChatGPT, Claude, Gemini, Grok, DeepSeek, WhatsApp et Telegram dans une seule fenêtre.
+
+Lancer
+------
+Double-clic sur Tiana.exe.
+
+Au premier lancement, chaque service affiche sa page de connexion normale.
+Connectez-vous une fois dans chaque service : la session est conservée dans un
+dossier séparé par service, sous %APPDATA%\Tiana. Vous restez connecté aux
+lancements suivants.
+
+Raccourcis
+----------
+Ctrl+1 .. Ctrl+7   passer d'un service à l'autre
+Ctrl+Tab / Ctrl+Maj+Tab   service suivant / précédent
+Ctrl+R             recharger la page du service affiché
+Ctrl+D             thème clair / sombre
+
+Comportement
+------------
+- Fermer la fenêtre laisse Tiana dans la zone de notification (icône à côté de
+  l'horloge). Clic gauche sur l'icône pour rouvrir, clic droit puis "Quitter"
+  pour fermer complètement.
+- Les liens vers d'autres sites s'ouvrent dans votre navigateur par défaut.
+  Les fenêtres de connexion (Google, Apple, Microsoft...) restent dans Tiana.
+- Les téléchargements vont dans votre dossier Téléchargements.
+
+Vie privée
+----------
+Tiana n'a pas de compte, pas de clé API et n'envoie rien ailleurs : c'est la
+page officielle de chaque service, chargée dans sa propre session locale.
+Les mots de passe sont saisis dans la page du service ; Tiana ne les lit ni ne
+les stocke.
+
+Désinstaller
+------------
+Supprimer le dossier Tiana. Pour effacer aussi les sessions :
+supprimer %APPDATA%\Tiana.
+
+Licence MIT.

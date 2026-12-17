@@ -1,0 +1,14 @@
+{
+  "name": "tiana",
+  "productName": "Tiana",
+  "version": "1.0.2",
+  "description": "ChatGPT, Claude, Gemini, Grok, DeepSeek and Telegram in one window",
+  "main": "app/main.js",
+  "author": "ahmed hamdi",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "electron": "^45.8.1",
+    "resedit": "^3.1.1"
+  }
+}

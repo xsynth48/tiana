@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="600" viewBox="0 0 1060 600">
+      <rect width="1060" height="600" fill="#ffffff"/>
+      <text x="24" y="36" font-size="24" font-weight="700" fill="#14181f" font-family="Noto Sans, DejaVu Sans, sans-serif">Gamme</text>
+      
+        <rect x="20" y="56" width="490" height="534" rx="18" fill="#f4f5f7"/>
+        <g transform="translate(137,88) scale(1.0)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <text x="265" y="374" text-anchor="middle" font-size="15" fill="#6b7280" font-family="Noto Sans, DejaVu Sans, sans-serif">256 px</text>
+        <g transform="translate(199,398) scale(0.125)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <g transform="translate(275,406) scale(0.0625)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <text x="215" y="452" text-anchor="middle" font-size="13" fill="#6b7280" font-family="Noto Sans, DejaVu Sans, sans-serif">32 px</text>
+        <text x="283" y="452" text-anchor="middle" font-size="13" fill="#6b7280" font-family="Noto Sans, DejaVu Sans, sans-serif">16 px</text>
+        <text x="265" y="560" text-anchor="middle" font-size="13" fill="#6b7280" font-family="Noto Sans, DejaVu Sans, sans-serif">sur fond clair</text>
+        
+      
+        <rect x="550" y="56" width="490" height="534" rx="18" fill="#14161a"/>
+        <g transform="translate(667,88) scale(1.0)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <text x="795" y="374" text-anchor="middle" font-size="15" fill="#9aa4b2" font-family="Noto Sans, DejaVu Sans, sans-serif">256 px</text>
+        <g transform="translate(729,398) scale(0.125)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <g transform="translate(805,406) scale(0.0625)">
+      <rect x="0" y="0" width="256" height="256" rx="56" fill="#f7f7f5"/>
+      
+    <rect x="58" y="156" width="32" height="40" rx="6" fill="#14181f"/>
+    <rect x="102" y="130" width="32" height="66" rx="6" fill="#14181f"/>
+    <rect x="146" y="100" width="32" height="96" rx="6" fill="#14181f"/>
+    <rect x="190" y="66" width="32" height="130" rx="6" fill="#14181f"/>
+    
+    </g>
+        <text x="745" y="452" text-anchor="middle" font-size="13" fill="#9aa4b2" font-family="Noto Sans, DejaVu Sans, sans-serif">32 px</text>
+        <text x="813" y="452" text-anchor="middle" font-size="13" fill="#9aa4b2" font-family="Noto Sans, DejaVu Sans, sans-serif">16 px</text>
+        <text x="795" y="560" text-anchor="middle" font-size="13" fill="#9aa4b2" font-family="Noto Sans, DejaVu Sans, sans-serif">sur fond sombre</text>
+        
+    </svg>

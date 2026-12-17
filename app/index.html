@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <title>Tiana</title>
+  <link rel="icon" type="image/png" href="assets/icon-64.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <div id="app">
+    <aside id="sidebar">
+      <div id="brand">
+        <img id="brandIcon" src="assets/icon-64.png" alt="">
+        <span class="brandname">Tiana</span>
+      </div>
+      <nav id="nav" aria-label="Services"></nav>
+      <div id="foot">
+        <button id="themeBtn" type="button" title="Thème clair / sombre (Ctrl+D)">
+          <span id="themeIcon">◐</span><span id="themeLabel">Thème</span>
+        </button>
+      </div>
+    </aside>
+    <main id="views"></main>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
