@@ -1,8 +1,8 @@
-# Tiana
+# Tiana AI
 
 ChatGPT, Claude, Gemini, Grok, DeepSeek, WhatsApp et Telegram dans une seule fenêtre Windows.
 
-Tiana est une coquille Electron : chaque service s'ouvre dans sa propre session
+Tiana AI est une coquille Electron : chaque service s'ouvre dans sa propre session
 persistante (partition séparée), donc on se connecte une fois et on reste
 connecté. Pas de clé API, pas de compte intermédiaire, aucune donnée ne transite
 ailleurs que vers le site officiel du service.
@@ -29,7 +29,7 @@ npm start          # lance l'app (Electron)
 ## Build Windows (depuis Linux ou macOS)
 
 ```bash
-bash build-win.sh  # produit dist/Tiana-1.0.2-win64.zip
+bash build-win.sh  # produit dist/Tiana-AI-1.0.3-win64.zip
 ```
 
 Le script télécharge le runtime Electron win32-x64, copie `app/` dans
@@ -42,6 +42,8 @@ métadonnées de version au PE (resedit, sans wine), puis zippe le dossier.
 - Session : cookie + `localStorage` écrits dans `persist:chatgpt`, app fermée,
   relancée, valeurs relues (`test/persist.js`)
 - `Tiana.exe` : PE32+ x86-64 GUI valide, ressources et icône présentes
+- Une seule entrée dans la barre des tâches : pas d'AppUserModelID custom,
+  l'identité Windows reste celle du chemin de l'exe (voir app/main.js)
 
 ## Licence
 
